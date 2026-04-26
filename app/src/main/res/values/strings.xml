@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">APP09_25_26_Scroll</string>
+    <string name="screen_title">ScrollView</string>
+    <string name="user_name">David Saltiveri Civit</string>
+    <string name="apple">Apple</string>
+    <string name="banana">Banana</string>
+    <string name="orange">Orange</string>
+    <string name="strawberry">Strawberry</string>
+    <string name="pineapple">Pineapple</string>
+    <string name="watermelon">Watermelon</string>
+</resources>
